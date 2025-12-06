@@ -1,0 +1,8 @@
+{
+	"name": "streamhouse-desktop",
+	"private": true,
+	"scripts": {
+		"dev": "tauri dev",
+		"build": "tauri build"
+	}
+}

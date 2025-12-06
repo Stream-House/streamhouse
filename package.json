@@ -1,0 +1,20 @@
+{
+	"name": "streamhouse",
+	"version": "0.1.0-alpha",
+	"description": "StreamHouse brings together movies, shows, music, and personal media into one unified streaming experience.\r This project is currently being rewritten for improved performance, cleaner architecture, and a more polished user experience.",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Stream-House/streamhouse.git"
+	},
+	"author": "jmpcx",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/Stream-House/streamhouse/issues"
+	},
+	"homepage": "https://github.com/Stream-House/streamhouse#readme",
+	"private": "true",
+	"workspaces": [
+		"packages/*",
+		"packages/app/*"
+	]
+}
